@@ -22,7 +22,9 @@ screenshotting them one by one.
   `pdftoppm` if that is what you already have.
 - **Python CLI and a localhost web UI.** The browser interface is served from
   `127.0.0.1` by Python's standard library; there is no CDN, no external font,
-  and no third-party JavaScript.
+  and no third-party JavaScript. (Prefer not to install Python? There is also a
+  free, zero-upload Chrome extension — [Unraster: PDF Slide Splitter & Image to
+  PPTX (v0.2.0)](https://chromewebstore.google.com/detail/unraster-pdf-slide-splitt/gdfminncknendhagkngepkgbijnicahh) — that splits slide PDFs locally in your browser with bundled `pdfjs-dist`.)
 - **Practical output.** Individual PNGs, a ZIP, a manifest with dimensions and
   byte sizes, and an offline `gallery.html` with a lightbox.
 - **Transparent PDFs are flattened onto white,** so slides with alpha do not
@@ -168,9 +170,14 @@ shapes in a `.pptx` — a PDF-to-PNG splitter is the wrong tool, and that is wor
 saying plainly. A public five-solution benchmark of NotebookLM-to-PowerPoint
 approaches is available at
 [unraster.ai/notebooklm-ppt-benchmark](https://unraster.ai/notebooklm-ppt-benchmark),
-and the broader project is at [unraster.ai](https://unraster.ai). It is useful
-context for choosing an editable-PowerPoint workflow; the PNG splitter in this
-repository stays deliberately focused on flat, high-quality images.
+and the broader project is at [unraster.ai](https://unraster.ai). If you prefer
+splitting PDFs inside Chrome without installing Python (or right-clicking any
+web image to open it on Unraster), the companion Chrome extension is available on
+the Chrome Web Store:
+[Unraster: PDF Slide Splitter & Image to PPTX (v0.2.0)](https://chromewebstore.google.com/detail/unraster-pdf-slide-splitt/gdfminncknendhagkngepkgbijnicahh).
+It is useful context for choosing an editable-PowerPoint workflow; the PNG
+splitter in this repository stays deliberately focused on flat, high-quality
+images.
 
 ## Limitations
 
